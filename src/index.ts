@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 /**
  * Google Cloud MCP Server
  *
